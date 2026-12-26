@@ -1,0 +1,15 @@
+# dsh-wenyan-voice：把“文言底稿 → 少女腔”的说话方式注入每个会话的系统提示。
+# 输入框工具行会多一枚“口吻 · 雌小鬼 ⇄”胶囊，点一下切到抽象傲娇，再点切回来。
+#
+# 可选配置（写在 profile 的 cordis.patch.yml 里，按 id 覆盖）：
+#   - id: dsh-wenyan-voice
+#     name: dsh-wenyan-voice
+#     config:
+#       enabled: true
+#       style: 雌小鬼   # 初始口吻；一键切换后的选择存在 $DSH_HOME/dsh-wenyan-voice/state.json
+#       order: 10250
+#
+# 关闭：在插件页关掉，或给上面的条目加 disabled: true。
+- insert:
+    - id: dsh-wenyan-voice
+      name: 'dsh-wenyan-voice'

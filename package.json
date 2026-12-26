@@ -1,0 +1,59 @@
+{
+  "name": "dsh-wenyan-voice",
+  "version": "1.2.0",
+  "description": "文言底稿 → 少女腔，输入框里一键切换：雌小鬼（促狭得意）与抽象傲娇（三分傲七分娇、脑洞离谱），顺手收掉列表、总结、客套那股 AI 味。",
+  "license": "MIT",
+  "author": "Rq-Jz (https://github.com/Rq-Jz)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Rq-Jz/dsh-wenyan-voice.git"
+  },
+  "homepage": "https://github.com/Rq-Jz/dsh-wenyan-voice#readme",
+  "bugs": {
+    "url": "https://github.com/Rq-Jz/dsh-wenyan-voice/issues"
+  },
+  "type": "module",
+  "main": "./lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "style",
+    "wenyan",
+    "文言",
+    "说人话",
+    "雌小鬼",
+    "mesugaki",
+    "抽象",
+    "傲娇",
+    "tsundere",
+    "一键切换"
+  ],
+  "dsh": {
+    "manifestVersion": 1,
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web"
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.0-rc.2 <0.4.0",
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  }
+}

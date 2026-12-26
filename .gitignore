@@ -1,0 +1,13 @@
+# 本机安装与构建产物
+node_modules/
+backup/
+*.tgz
+*.log
+
+# 编辑器与系统垃圾
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+coverage/
+*.tsbuildinfo
